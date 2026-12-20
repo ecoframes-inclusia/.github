@@ -26,7 +26,7 @@ as separate repositories under MIT.
 ## Follow and contact
 
 - Videos, with captions and audio description: [YouTube @inclusiahub](https://www.youtube.com/@inclusiahub)
-- Boards page, every document in your browser: [ecoframes-inclusia.github.io/inclusia-hub-hardware](https://ecoframes-inclusia.github.io/inclusia-hub-hardware/)
+- Boards page, every document in your browser: [inclusia.ecoframes.gr](https://inclusia.ecoframes.gr/)
 - Project page: [EasyEDA Spark 2026](https://oshwlab.com/info765/project_vvfmarmk)
 - Questions, venues and festivals, accessibility feedback: [Discussions](https://github.com/orgs/ecoframes-inclusia/discussions)
 - Contact: info@ecoframes.gr
