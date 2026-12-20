@@ -1,0 +1,33 @@
+name: Build help
+description: A question about ordering, assembling or bringing up the boards, the case or the firmware.
+labels: [build help]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a general question, Discussions (category "Build help") may be faster.
+        The boards are release candidates (v1.0.0-rc.1). Never connect mains voltage to any board.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - Power Board
+        - HALL Board
+        - S31 Card
+        - P4 Card
+        - Audio IN Card
+        - Audio OUT Card
+        - Motherboard
+        - Enclosure
+        - Firmware build
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Which step of which document, and what you see.
+    validations:
+      required: true

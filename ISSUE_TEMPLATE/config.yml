@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions, venues and festivals, accessibility feedback
+    url: https://github.com/ecoframes-inclusia/inclusia-hub-hardware/discussions
+    about: Ask a question or tell us about your screening in Discussions.
+  - name: Security problem
+    url: https://github.com/ecoframes-inclusia/inclusia-hub-firmware/security/policy
+    about: Please report security problems privately, as the security policy explains.

@@ -27,6 +27,7 @@ as separate repositories under MIT.
 
 - Videos, with captions and audio description: [YouTube @inclusiahub](https://www.youtube.com/@inclusiahub)
 - Project page: [EasyEDA Spark 2026](https://oshwlab.com/info765/project_vvfmarmk)
+- Questions, venues and festivals, accessibility feedback: [Discussions](https://github.com/ecoframes-inclusia/inclusia-hub-hardware/discussions)
 - Contact: info@ecoframes.gr
 
 <sub>Bluetooth® and Auracast™ are trademarks of Bluetooth SIG, Inc. This open-source project is not qualified or licensed by the Bluetooth SIG. Espressif and ESP32 are trademarks of Espressif Systems. "Inclusia", "Inclusia Hub" and "EcoFrames" and their logos are not licensed for use by others.</sub>

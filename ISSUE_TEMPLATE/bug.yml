@@ -1,0 +1,43 @@
+name: Something does not work
+description: A fault in the firmware, a board design, a document or the case.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. The Inclusia Hub is under development (release candidate v1.0.0-rc.1).
+        Please write in English or Greek. Do not paste passwords, PINs or keys.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - Firmware
+        - Power Board
+        - HALL Board
+        - S31 Card
+        - P4 Card
+        - Audio IN Card
+        - Audio OUT Card
+        - Motherboard
+        - Enclosure
+        - Documents
+        - Other or not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version, commit or document revision
+      placeholder: "e.g. v1.0.0-rc.1, commit 66e7c82, INC-HALL-DS r1.9"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      description: The steps, your setup (development boards or Inclusia boards), and any log or picture.
