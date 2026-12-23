@@ -9,7 +9,7 @@ hearing aids and headsets over Bluetooth® LE Audio, and smartphones over the ve
 
 By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for EasyEDA Spark 2026.
 
-> **Project under development.** The boards are release candidates (v1.0.0-rc.1) and not yet delivered. Nothing is
+> **Project under development.** The boards are release candidates (v1.0.0-rc.1; the HALL Board v1.0.0-rc.2) and not yet delivered. Nothing is
 > certified: we make no claim of Bluetooth qualification or Auracast certification, and there is no EMC, radio or safety
 > approval. The firmware runs today on ESP32 development boards, our prototype.
 

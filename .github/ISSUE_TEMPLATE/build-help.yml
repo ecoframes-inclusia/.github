@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         For a general question, Discussions (category "Build help") may be faster.
-        The boards are release candidates (v1.0.0-rc.1). Never connect mains voltage to any board.
+        The boards are release candidates (v1.0.0-rc.1; the HALL Board v1.0.0-rc.2). Never connect mains voltage to any board.
   - type: dropdown
     id: part
     attributes:
