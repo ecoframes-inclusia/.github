@@ -40,4 +40,4 @@ body:
     id: steps
     attributes:
       label: How can we see it ourselves?
-      description: The steps, your setup (development boards or Inclusia boards), and any log or picture.
+      description: The steps, your setup (Inclusia Hub development prototype or Inclusia Hub boards), and any log or picture.

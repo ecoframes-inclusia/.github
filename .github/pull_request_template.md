@@ -8,7 +8,7 @@
 
 - [ ] Hardware (a board, the Motherboard or the enclosure)
 - [ ] Firmware
-- [ ] Show Player or EcoFrames Listen
+- [ ] Show Player Windows software or EcoFrames Listen Android app
 - [ ] Documents only
 
 ## Checks
