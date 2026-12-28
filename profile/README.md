@@ -7,7 +7,7 @@ once; every person in the hall chooses the version they need: the original sound
 description, an easier version, subtitles read aloud, or their own volume. The sound reaches Auracast™-ready earbuds,
 hearing aids and headsets over Bluetooth® LE Audio, and smartphones over the venue's Wi-Fi.
 
-By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for EasyEDA Spark 2026.
+By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for EasyEDA Spark 2027.
 
 > **Project under development.** The boards are release candidates (v1.0.0-rc.1; the HALL Board and the P4 Card v1.0.0-rc.2, the Motherboard v1.0.0-rc.3). Nothing is
 > certified: we make no claim of Bluetooth qualification or Auracast certification, and there is no EMC, radio or safety
@@ -27,7 +27,7 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for E
 
 - Videos, with captions and audio description: [YouTube @inclusiahub](https://www.youtube.com/@inclusiahub)
 - Website, the whole project, the boards and the firmware in your browser: [inclusia.ecoframes.gr](https://inclusia.ecoframes.gr/)
-- Project page: [EasyEDA Spark 2026](https://oshwlab.com/info765/project_vvfmarmk)
+- Project page: [EasyEDA Spark 2027](https://oshwlab.com/info765/project_vvfmarmk)
 - Questions, venues and festivals, accessibility feedback: [Discussions](https://github.com/orgs/ecoframes-inclusia/discussions)
 - Contact: info@ecoframes.gr
 
