@@ -11,7 +11,8 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for E
 
 > **Project under development.** The boards are release candidates (v1.0.0-rc.1; the HALL Board and the P4 Card v1.0.0-rc.2, the Motherboard v1.0.0-rc.3). Nothing is
 > certified: we make no claim of Bluetooth qualification or Auracast certification, and there is no EMC, radio or safety
-> approval. The firmware runs today on ESP32 development boards, our prototype.
+> approval. The firmware runs today on the Inclusia Hub development prototype
+> (Waveshare ESP32-P4-Module-DEV-KIT and Espressif ESP32-S31 boards).
 
 ## Repositories
 
@@ -19,9 +20,9 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for E
 |---|---|---|
 | [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware) | The boards (Power, HALL, S31, P4, Audio IN, Audio OUT, Motherboard), the enclosure, documents and the test report | CERN-OHL-S-2.0; documents CC BY-SA 4.0 |
 | [inclusia-hub-firmware](https://github.com/ecoframes-inclusia/inclusia-hub-firmware) | The firmware of the hub (ESP32-P4), the radios (ESP32-S31), the encoder and the touch screen | Apache-2.0 |
+| [ecoframes-show-player](https://github.com/ecoframes-inclusia/ecoframes-show-player) | The Show Player Windows software: plays the film and sends its sound versions to the hub (alpha 0.57.8) | MIT |
 
-The Show Player (the film player on the laptop) and the EcoFrames Listen app (on the audience's smartphones) follow
-as separate repositories under MIT.
+The EcoFrames Listen Android app (on the audience's smartphones) is a separate project.
 
 ## Follow and contact
 
