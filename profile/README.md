@@ -21,8 +21,7 @@ By [EcoFrames non-profit organisation](https://ecoframes.gr), Greece. Made for E
 | [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware) | The boards (Power, HALL, S31, P4, Audio IN, Audio OUT, Motherboard), the enclosure, documents and the test report | CERN-OHL-S-2.0; documents CC BY-SA 4.0 |
 | [inclusia-hub-firmware](https://github.com/ecoframes-inclusia/inclusia-hub-firmware) | The firmware of the hub (ESP32-P4), the radios (ESP32-S31), the encoder and the touch screen | Apache-2.0 |
 | [ecoframes-show-player](https://github.com/ecoframes-inclusia/ecoframes-show-player) | The Show Player Windows software: plays the film and sends its sound versions to the hub (alpha 0.57.8) | MIT |
-
-The EcoFrames Listen Android app (on the audience's smartphones) is a separate project.
+| [ecoframes-listen](https://github.com/ecoframes-inclusia/ecoframes-listen) | The EcoFrames Listen Android app: the audience's smartphone app, made to be used with a screen reader (alpha 1.0.0) | MIT |
 
 ## Follow and contact
 
